@@ -1,0 +1,6 @@
+{
+  "name": "StreetMapper",
+  "description": "100% offline wide-angle street-level imagery capture, speed-adaptive GPS tracking, split-screen OSM annotation, and JOSM-ready GPX/EXIF ZIP export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

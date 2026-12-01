@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">StreetMapper</string>
+    <string name="app_subtitle">Offline JOSM Field Survey</string>
+
+    <!-- Navigation & Actions -->
+    <string name="action_new_session">New Capture</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_export_josm">Export JOSM ZIP</string>
+    <string name="action_review">Review &amp; Tag</string>
+    <string name="action_resume_capture">Resume</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_back">Back</string>
+    <string name="action_start_capture">Start Recording</string>
+    <string name="action_pause_capture">Pause</string>
+    <string name="action_stop_capture">Finish &amp; Save</string>
+    <string name="action_manual_snap">Manual Shot</string>
+    <string name="action_blackout_on">Blackout Saver</string>
+    <string name="action_previous_point">Previous point</string>
+    <string name="action_next_point">Next point</string>
+    <string name="action_edit_note">Edit OSM Note</string>
+    <string name="action_load_map_file">Load .map File</string>
+    <string name="action_clear_map_file">Clear .map</string>
+
+    <!-- Capture Telemetry & Status -->
+    <string name="status_recording">RECORDING</string>
+    <string name="status_paused">PAUSED</string>
+    <string name="status_stationary_paused">STATIONARY • AUTO-PAUSED</string>
+    <string name="status_waiting_gps">ACQUIRING GPS FIX</string>
+    <string name="status_blackout_hint">BLACKOUT SAVER ACTIVE • DOUBLE-TAP TO WAKE</string>
+    <string name="setting_anti_blur_title">Moving Anti-Blur Suite</string>
+    <string name="setting_anti_blur_subtitle">Hybrid fast shutter in daylight (auto in low light), OIS/EIS, moving ∞ focus lock, gyro bump filter &amp; 2-frame sharpest pick.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Roadside Capture Service</string>
+    <string name="notification_channel_desc">Ongoing notification while capturing GPS-tagged street imagery</string>
+    <string name="notification_title">StreetMapper Recording</string>
+
+    <!-- Empty states & dialogs -->
+    <string name="empty_projects_title">No Survey Projects Yet</string>
+    <string name="empty_projects_subtitle">Start an offline capture session to record speed-adaptive street imagery for JOSM.</string>
+    <string name="dialog_new_project_title">New Survey Session</string>
+    <string name="dialog_project_name_label">Project Name</string>
+    <string name="dialog_delete_project_title">Delete Survey Project?</string>
+    <string name="dialog_delete_project_message">This permanently deletes the GPS track, notes, and all captured JPEG images from device storage.</string>
+    <string name="permissions_required_title">Camera &amp; GPS Permissions Needed</string>
+    <string name="permissions_required_body">StreetMapper works 100% offline using your device\'s GPS receiver and primary rear camera to capture and geotag street-level photos.</string>
+    <string name="action_grant_permissions">Grant Permissions</string>
+</resources>
