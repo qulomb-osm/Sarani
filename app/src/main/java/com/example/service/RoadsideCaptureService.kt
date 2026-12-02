@@ -19,7 +19,7 @@ import androidx.lifecycle.LifecycleService
 import androidx.lifecycle.lifecycleScope
 import com.example.MainActivity
 import com.example.R
-import com.example.StreetMapperApplication
+import com.example.SaraniApplication
 import com.example.camera.CameraCompassMonitor
 import com.example.camera.MotionStabilityMonitor
 import com.example.camera.WideAngleCameraManager
@@ -100,7 +100,7 @@ class RoadsideCaptureService : LifecycleService() {
         promoteToForeground()
         acquireCpuWakeLock()
 
-        val app = application as StreetMapperApplication
+        val app = application as SaraniApplication
         val repository = app.repository
 
         lifecycleScope.launch {
@@ -282,7 +282,7 @@ class RoadsideCaptureService : LifecycleService() {
         if (projectId <= 0L) return
         if (!isCaptureInProgress.compareAndSet(false, true)) return
 
-        val app = application as StreetMapperApplication
+        val app = application as SaraniApplication
         val repository = app.repository
         val snapshotTelemetry = CaptureServiceBridge.telemetry.value
 
@@ -504,7 +504,7 @@ class RoadsideCaptureService : LifecycleService() {
         val pm = getSystemService(Context.POWER_SERVICE) as PowerManager
         wakeLock = pm.newWakeLock(
             PowerManager.PARTIAL_WAKE_LOCK,
-            "StreetMapper::RoadsideCaptureWakeLock"
+            "Sarani::RoadsideCaptureWakeLock"
         ).apply {
             setReferenceCounted(false)
             acquire(6 * 60 * 60 * 1000L) // Max 6h safety timeout
@@ -525,7 +525,7 @@ class RoadsideCaptureService : LifecycleService() {
 
     companion object {
         private const val TAG = "RoadsideCaptureService"
-        private const val CHANNEL_ID = "streetmapper_capture_channel"
+        private const val CHANNEL_ID = "sarani_capture_channel"
         private const val NOTIFICATION_ID = 4012
 
         const val ACTION_START = "com.example.action.CAPTURE_START"

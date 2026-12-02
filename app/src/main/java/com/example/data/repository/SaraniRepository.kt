@@ -5,7 +5,7 @@ import android.net.Uri
 import android.provider.OpenableColumns
 import com.example.data.local.ProjectEntity
 import com.example.data.local.ProjectSummary
-import com.example.data.local.StreetMapperDao
+import com.example.data.local.SaraniDao
 import com.example.data.local.TrackPointEntity
 import com.example.data.preferences.CaptureSettings
 import com.example.data.preferences.CaptureSettingsStore
@@ -17,9 +17,9 @@ import kotlinx.coroutines.withContext
 import java.io.File
 import java.io.FileOutputStream
 
-class StreetMapperRepository(
+class SaraniRepository(
     private val context: Context,
-    private val dao: StreetMapperDao,
+    private val dao: SaraniDao,
     private val settingsStore: CaptureSettingsStore
 ) {
     val projectSummaries: Flow<List<ProjectSummary>> = dao.observeProjectSummaries()

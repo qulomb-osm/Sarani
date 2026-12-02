@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="docs/images/streetmapper-banner.jpg" alt="StreetMapper — Offline Street-Level Imagery & JOSM Mapping" width="100%" />
+<img src="docs/images/sarani-banner.jpg" alt="Sarani — Offline Street-Level Imagery & JOSM Mapping" width="100%" />
 
-# StreetMapper
+# Sarani
 
 **100% Offline Street-Level Imagery, GPS Survey Annotation & One-Tap JOSM Export for OpenStreetMap Field Mappers**
 
@@ -13,7 +13,7 @@
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)](LICENSE)
 
 <p>
-  <a href="#why-streetmapper">Features</a> •
+  <a href="#why-sarani">Features</a> •
   <a href="#field-to-josm-workflow">Workflow</a> •
   <a href="#field-mapper-quick-start">Quick Start</a> •
   <a href="#opening-your-survey-in-josm">JOSM Import</a> •
@@ -27,9 +27,9 @@
 
 ---
 
-## Why StreetMapper?
+## Why Sarani?
 
-**StreetMapper** is built from the ground up for OpenStreetMap contributors who survey roads, footpaths, bike lanes, and rural tracks where mobile data is unavailable, expensive, or unwanted. Mount your phone on a bicycle, car dashboard, or carry it on foot — StreetMapper automatically snaps crisp, stabilized, compass-oriented roadside photos at your chosen distance interval and packages everything into a ready-to-open **JOSM ZIP archive**.
+**Sarani** is built from the ground up for OpenStreetMap contributors who survey roads, footpaths, bike lanes, and rural tracks where mobile data is unavailable, expensive, or unwanted. Mount your phone on a bicycle, car dashboard, or carry it on foot — Sarani automatically snaps crisp, stabilized, compass-oriented roadside photos at your chosen distance interval and packages everything into a ready-to-open **JOSM ZIP archive**.
 
 | Capability | What It Does for Field Mappers |
 | :--- | :--- |
@@ -62,22 +62,22 @@ flowchart LR
 3. Allow installation from your browser or file manager if prompted.
 
 > [!NOTE]
-> StreetMapper requires no account, no login, and no Google Play Services. It works cleanly on stock Android, GrapheneOS, LineageOS, and de-Googled devices.
+> Sarani requires no account, no login, and no Google Play Services. It works cleanly on stock Android, GrapheneOS, LineageOS, and de-Googled devices.
 
 ---
 
 ### Step 2 — Load an Offline Mapsforge `.map` File
 
-StreetMapper renders full offline vector street maps directly in the review screen using standard **Mapsforge `.map`** files (no tile servers or mobile data required):
+Sarani renders full offline vector street maps directly in the review screen using standard **Mapsforge `.map`** files (no tile servers or mobile data required):
 
 1. Download a free regional `.map` file from:
    - **[OpenAndroMaps](https://www.openandromaps.org/en/downloads)** *(recommended for rich cycling, footpath, and POI detail)*
    - **[Mapsforge Official Downloads](https://download.mapsforge.org/maps/v5/)** *(lightweight country/state extracts)*
 2. Copy the `.map` file to your phone's `Downloads` folder (unzip if the download is a `.zip`).
-3. Open **StreetMapper → Capture Settings** (gear icon) or tap the **Load .map** button inside any project's Review screen, and pick your `.map` file.
+3. Open **Sarani → Capture Settings** (gear icon) or tap the **Load .map** button inside any project's Review screen, and pick your `.map` file.
 
 > [!TIP]
-> If you don't load a `.map` file right away, StreetMapper still renders your full GPS track, numbered points, directional arrows, and 60° camera FOV cone over a clean high-contrast coordinate grid.
+> If you don't load a `.map` file right away, Sarani still renders your full GPS track, numbered points, directional arrows, and 60° camera FOV cone over a clean high-contrast coordinate grid.
 
 ---
 
@@ -96,13 +96,13 @@ Open **Settings** from the Project Hub before heading out:
 
 ### Step 4 — Record a Survey on the Move
 
-1. Tap **New Survey** on the Project Hub and give your survey a descriptive name (e.g., `Main_St_Northbound`).
+1. Tap **New Capture** on the Project Hub and give your survey a descriptive name (e.g., `Main_St_Northbound`).
 2. Grant **Camera**, **Precise Location**, and **Notifications** permissions when prompted.
 3. Wait a few seconds outdoors for the green **GPS Locked** telemetry pill.
-4. Start moving — StreetMapper automatically triggers a photo every time you travel your configured distance:
+4. Start moving — Sarani automatically triggers a photo every time you travel your configured distance:
    - **Auto-Pause While Stopped:** Automatically pauses distance captures below `0.5 m/s` (`~1.8 km/h`) so red lights and stops never fill your storage with duplicate photos.
    - **Manual Shutter:** Tap the shutter button anytime to capture a specific landmark, house number, or sign on demand.
-   - **OLED Stealth / Blackout Mode:** Tap the **Stealth (moon)** icon to black out the viewfinder and dim the screen while the foreground service keeps recording GPS + photos continuously — dramatically extending battery life on long surveys.
+   - **OLED Stealth / Blackout Mode:** Tap the **Blackout Saver (moon)** icon to black out the viewfinder and dim the screen while the foreground service keeps recording GPS + photos continuously — dramatically extending battery life on long surveys.
    - **Resume Anytime:** Stop a survey and return to the same project later to continue adding points seamlessly.
 
 ---
@@ -145,12 +145,12 @@ Main_St_Northbound_josm.zip
 3. **Load the geotagged photos** by dragging all `IMG_*.jpg` files onto JOSM (or `File → Open…` selecting the JPEGs).
 
 > [!TIP]
-> Because every photo contains standard EXIF `GPSImgDirection` (referenced to **True North**, `"T"`), JOSM automatically draws camera viewing direction cones on the map layer — matching the exact arrows you saw in StreetMapper's review screen!
+> Because every photo contains standard EXIF `GPSImgDirection` (referenced to **True North**, `"T"`), JOSM automatically draws camera viewing direction cones on the map layer — matching the exact arrows you saw in Sarani's review screen!
 
 ### Embedded Metadata Reference
 
 <details>
-<summary><strong>Click to inspect the exact EXIF &amp; GPX 1.1 schema written by StreetMapper</strong></summary>
+<summary><strong>Click to inspect the exact EXIF &amp; GPX 1.1 schema written by Sarani</strong></summary>
 
 #### JPEG EXIF Tags (`ExifInterface`)
 | EXIF Tag | Value Written |
@@ -186,7 +186,7 @@ Main_St_Northbound_josm.zip
 
 ## Motion-Blur Prevention & Camera Heading
 
-Capturing sharp street signs from a moving bicycle or vehicle is notoriously hard with standard camera apps. StreetMapper uses a 4-layer hardware + software pipeline:
+Capturing sharp street signs from a moving bicycle or vehicle is notoriously hard with standard camera apps. Sarani uses a 4-layer hardware + software pipeline:
 
 1. **Smart Hybrid Shutter (Speed-Adaptive Exposure):**
    | Travel Speed | Daylight Shutter Ceiling | Low-Light / Shade Behavior |
@@ -209,7 +209,7 @@ Capturing sharp street signs from a moving bicycle or vehicle is notoriously har
 ## 100% Offline Privacy & Permissions
 
 > [!IMPORTANT]
-> **Zero Mobile Data Guarantee:** StreetMapper does **not** declare `android.permission.INTERNET` or `ACCESS_NETWORK_STATE` in its manifest, does **not** bundle any analytics/telemetry SDKs, does **not** call Google Play Services Location, and explicitly sets `android:allowBackup="false"` with empty cloud backup rules so your survey photos and GPS tracks never leave your device unless you manually export a ZIP.
+> **Zero Mobile Data Guarantee:** Sarani does **not** declare `android.permission.INTERNET` or `ACCESS_NETWORK_STATE` in its manifest, does **not** bundle any analytics/telemetry SDKs, does **not** call Google Play Services Location, and explicitly sets `android:allowBackup="false"` with empty cloud backup rules so your survey photos and GPS tracks never leave your device unless you manually export a ZIP.
 
 | Android Permission | Why It Is Needed | Used for Network? |
 | :--- | :--- | :---: |
@@ -226,13 +226,13 @@ Capturing sharp street signs from a moving bicycle or vehicle is notoriously har
 <details>
 <summary><strong>GPS takes a moment to lock on first launch</strong></summary>
 
-Because StreetMapper uses pure offline satellite `GPS_PROVIDER` (no cellular/Wi-Fi network assist), a cold start indoors or in dense urban canyons can take 20–60 seconds. Start the survey outdoors with a clear view of the sky before riding off.
+Because Sarani uses pure offline satellite `GPS_PROVIDER` (no cellular/Wi-Fi network assist), a cold start indoors or in dense urban canyons can take 20–60 seconds. Start the survey outdoors with a clear view of the sky before riding off.
 </details>
 
 <details>
 <summary><strong>Preventing Android battery killers from stopping long rides</strong></summary>
 
-On devices with aggressive background battery managers (Samsung, Xiaomi, OnePlus, Huawei), set StreetMapper's battery usage to **Unrestricted** in Android App Info so the foreground capture service runs uninterrupted for multi-hour surveys.
+On devices with aggressive background battery managers (Samsung, Xiaomi, OnePlus, Huawei), set Sarani's battery usage to **Unrestricted** in Android App Info so the foreground capture service runs uninterrupted for multi-hour surveys.
 </details>
 
 <details>
@@ -251,7 +251,7 @@ Make sure the `.map` file covers the geographic region of your captured GPS trac
 
 ## Building from Source
 
-StreetMapper is a standard Kotlin + Jetpack Compose Android project with no API keys or backend setup required.
+Sarani is a standard Kotlin + Jetpack Compose Android project with no API keys or backend setup required.
 
 ### Prerequisites
 - **JDK 11+**
@@ -262,8 +262,8 @@ StreetMapper is a standard Kotlin + Jetpack Compose Android project with no API 
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/streetmapper.git
-cd streetmapper
+git clone https://github.com/<your-username>/sarani.git
+cd sarani
 
 # Assemble debug APK
 gradle :app:assembleDebug
@@ -290,7 +290,7 @@ gradle :app:testDebugUnitTest
 Contributions, bug reports, device compatibility notes, and field-mapping feature ideas are very welcome!
 
 1. Fork the repository and create a feature branch (`git checkout -b feat/your-improvement`).
-2. Keep StreetMapper **100% offline** — please do not introduce `INTERNET` permissions, cloud telemetry, or closed-source dependencies.
+2. Keep Sarani **100% offline** — please do not introduce `INTERNET` permissions, cloud telemetry, or closed-source dependencies.
 3. Add or update unit tests for core logic and verify `gradle :app:testDebugUnitTest` passes.
 4. Open a Pull Request describing the field-mapping problem solved.
 
@@ -298,5 +298,5 @@ Contributions, bug reports, device compatibility notes, and field-mapping featur
 
 ## License
 
-StreetMapper is free and open-source software licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
+Sarani is free and open-source software licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
 See the [LICENSE](LICENSE) file for the full license text.

@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">StreetMapper</string>
+    <string name="app_name">Sarani</string>
     <string name="app_subtitle">Offline JOSM Field Survey</string>
 
     <!-- Navigation & Actions -->
@@ -35,7 +35,7 @@
     <!-- Notifications -->
     <string name="notification_channel_name">Roadside Capture Service</string>
     <string name="notification_channel_desc">Ongoing notification while capturing GPS-tagged street imagery</string>
-    <string name="notification_title">StreetMapper Recording</string>
+    <string name="notification_title">Sarani Recording</string>
 
     <!-- Empty states & dialogs -->
     <string name="empty_projects_title">No Survey Projects Yet</string>
@@ -45,6 +45,6 @@
     <string name="dialog_delete_project_title">Delete Survey Project?</string>
     <string name="dialog_delete_project_message">This permanently deletes the GPS track, notes, and all captured JPEG images from device storage.</string>
     <string name="permissions_required_title">Camera &amp; GPS Permissions Needed</string>
-    <string name="permissions_required_body">StreetMapper works 100% offline using your device\'s GPS receiver and primary rear camera to capture and geotag street-level photos.</string>
+    <string name="permissions_required_body">Sarani works 100% offline using your device\'s GPS receiver and primary rear camera to capture and geotag street-level photos.</string>
     <string name="action_grant_permissions">Grant Permissions</string>
 </resources>

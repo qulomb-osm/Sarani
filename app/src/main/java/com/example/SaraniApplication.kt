@@ -1,31 +1,31 @@
 package com.example
 
 import android.app.Application
-import com.example.data.local.StreetMapperDatabase
+import com.example.data.local.SaraniDatabase
 import com.example.data.preferences.CaptureSettingsStore
-import com.example.data.repository.StreetMapperRepository
+import com.example.data.repository.SaraniRepository
 import com.example.export.JosmZipExporter
 import org.mapsforge.map.android.graphics.AndroidGraphicFactory
 
-class StreetMapperApplication : Application() {
+class SaraniApplication : Application() {
 
     override fun onCreate() {
         super.onCreate()
         AndroidGraphicFactory.createInstance(this)
     }
 
-    val database: StreetMapperDatabase by lazy {
-        StreetMapperDatabase.getInstance(this)
+    val database: SaraniDatabase by lazy {
+        SaraniDatabase.getInstance(this)
     }
 
     val settingsStore: CaptureSettingsStore by lazy {
         CaptureSettingsStore(this)
     }
 
-    val repository: StreetMapperRepository by lazy {
-        StreetMapperRepository(
+    val repository: SaraniRepository by lazy {
+        SaraniRepository(
             context = this,
-            dao = database.streetMapperDao(),
+            dao = database.saraniDao(),
             settingsStore = settingsStore
         )
     }

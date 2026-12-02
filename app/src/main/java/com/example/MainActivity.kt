@@ -23,8 +23,8 @@ import androidx.navigation.navArgument
 import com.example.ui.capture.LiveCaptureScreen
 import com.example.ui.hub.ProjectHubScreen
 import com.example.ui.review.SplitReviewScreen
-import com.example.ui.theme.StreetMapperTheme
-import com.example.viewmodel.StreetMapperViewModel
+import com.example.ui.theme.SaraniTheme
+import com.example.viewmodel.SaraniViewModel
 
 object AppRoutes {
     const val ROUTE_PROJECT_HUB = "project_hub"
@@ -43,24 +43,24 @@ class MainActivity : ComponentActivity() {
             navigationBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT)
         )
 
-        val app = application as StreetMapperApplication
+        val app = application as SaraniApplication
 
         setContent {
-            StreetMapperTheme {
-                val viewModel: StreetMapperViewModel = viewModel(
-                    factory = StreetMapperViewModel.Factory(
+            SaraniTheme {
+                val viewModel: SaraniViewModel = viewModel(
+                    factory = SaraniViewModel.Factory(
                         repository = app.repository,
                         josmExporter = app.josmExporter
                     )
                 )
-                StreetMapperAppNavHost(viewModel = viewModel)
+                SaraniAppNavHost(viewModel = viewModel)
             }
         }
     }
 }
 
 @Composable
-private fun StreetMapperAppNavHost(viewModel: StreetMapperViewModel) {
+private fun SaraniAppNavHost(viewModel: SaraniViewModel) {
     val navController = rememberNavController()
 
     val projects by viewModel.projectSummaries.collectAsStateWithLifecycle()

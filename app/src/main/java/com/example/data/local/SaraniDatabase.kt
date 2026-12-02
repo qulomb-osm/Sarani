@@ -12,12 +12,12 @@ import androidx.sqlite.db.SupportSQLiteDatabase
     version = 2,
     exportSchema = false
 )
-abstract class StreetMapperDatabase : RoomDatabase() {
-    abstract fun streetMapperDao(): StreetMapperDao
+abstract class SaraniDatabase : RoomDatabase() {
+    abstract fun saraniDao(): SaraniDao
 
     companion object {
         @Volatile
-        private var INSTANCE: StreetMapperDatabase? = null
+        private var INSTANCE: SaraniDatabase? = null
 
         /**
          * Non-destructive migration preserving all existing offline survey projects & photos
@@ -29,12 +29,12 @@ abstract class StreetMapperDatabase : RoomDatabase() {
             }
         }
 
-        fun getInstance(context: Context): StreetMapperDatabase {
+        fun getInstance(context: Context): SaraniDatabase {
             return INSTANCE ?: synchronized(this) {
                 INSTANCE ?: Room.databaseBuilder(
                     context.applicationContext,
-                    StreetMapperDatabase::class.java,
-                    "streetmapper_offline.db"
+                    SaraniDatabase::class.java,
+                    "sarani_offline.db"
                 )
                     .addMigrations(MIGRATION_1_2)
                     .build()

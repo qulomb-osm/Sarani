@@ -9,7 +9,7 @@ import com.example.data.local.ProjectSummary
 import com.example.data.local.TrackPointEntity
 import com.example.data.preferences.CaptureSettings
 import com.example.data.preferences.ResolutionPreset
-import com.example.data.repository.StreetMapperRepository
+import com.example.data.repository.SaraniRepository
 import com.example.export.ExportResult
 import com.example.export.JosmZipExporter
 import com.example.service.CaptureServiceBridge
@@ -55,8 +55,8 @@ object OsmTagPresets {
 }
 
 @OptIn(ExperimentalCoroutinesApi::class)
-class StreetMapperViewModel(
-    private val repository: StreetMapperRepository,
+class SaraniViewModel(
+    private val repository: SaraniRepository,
     private val josmExporter: JosmZipExporter
 ) : ViewModel() {
 
@@ -199,7 +199,7 @@ class StreetMapperViewModel(
         pendingExportProjectId = projectId
         val projectName = projectSummaries.value.firstOrNull { it.id == projectId }?.name
             ?: reviewProject.value?.takeIf { it.id == projectId }?.name
-            ?: "streetmapper_survey"
+            ?: "sarani_survey"
         return JosmZipExporter.sanitizeArchiveName(projectName)
     }
 
@@ -258,12 +258,12 @@ class StreetMapperViewModel(
     }
 
     class Factory(
-        private val repository: StreetMapperRepository,
+        private val repository: SaraniRepository,
         private val josmExporter: JosmZipExporter
     ) : ViewModelProvider.Factory {
         @Suppress("UNCHECKED_CAST")
         override fun <T : ViewModel> create(modelClass: Class<T>): T {
-            return StreetMapperViewModel(repository, josmExporter) as T
+            return SaraniViewModel(repository, josmExporter) as T
         }
     }
 }

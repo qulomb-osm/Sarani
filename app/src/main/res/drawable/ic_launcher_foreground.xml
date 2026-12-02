@@ -3,6 +3,6 @@
     <item
         android:width="66dp"
         android:height="66dp"
-        android:drawable="@drawable/app_icon_streetmapper_1795762951810"
+        android:drawable="@drawable/app_icon_sarani"
         android:gravity="center" />
 </layer-list>

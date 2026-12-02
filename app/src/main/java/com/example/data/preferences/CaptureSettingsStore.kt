@@ -13,7 +13,7 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 
 private val Context.captureSettingsDataStore: DataStore<Preferences> by preferencesDataStore(
-    name = "streetmapper_capture_settings"
+    name = "sarani_capture_settings"
 )
 
 enum class ResolutionPreset(val label: String, val maxWidth: Int, val maxHeight: Int) {

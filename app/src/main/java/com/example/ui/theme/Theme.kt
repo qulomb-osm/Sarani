@@ -41,7 +41,7 @@ private val TacticalDarkColorScheme = darkColorScheme(
     outlineVariant = ColorAlphaOutline
 )
 
-val StreetMapperShapes = Shapes(
+val SaraniShapes = Shapes(
     extraSmall = RoundedCornerShape(6.dp),
     small = RoundedCornerShape(10.dp),
     medium = RoundedCornerShape(12.dp),
@@ -50,13 +50,13 @@ val StreetMapperShapes = Shapes(
 )
 
 @Composable
-fun StreetMapperTheme(
+fun SaraniTheme(
     content: @Composable () -> Unit
 ) {
     MaterialTheme(
         colorScheme = TacticalDarkColorScheme,
-        typography = StreetMapperTypography,
-        shapes = StreetMapperShapes,
+        typography = SaraniTypography,
+        shapes = SaraniShapes,
         content = content
     )
 }

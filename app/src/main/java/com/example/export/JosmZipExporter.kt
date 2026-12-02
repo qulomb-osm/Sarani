@@ -213,7 +213,7 @@ class JosmZipExporter(private val context: Context?) {
         return buildString {
             appendLine("""<?xml version="1.0" encoding="UTF-8"?>""")
             appendLine(
-                """<gpx version="1.1" creator="StreetMapper Offline JOSM Exporter" """ +
+                """<gpx version="1.1" creator="Sarani Offline JOSM Exporter" """ +
                     """xmlns="http://www.topografix.com/GPX/1/1" """ +
                     """xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" """ +
                     """xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">"""
@@ -318,7 +318,7 @@ class JosmZipExporter(private val context: Context?) {
                 .trim()
                 .replace(Regex("[^a-zA-Z0-9_-]+"), "_")
                 .trim('_')
-                .ifEmpty { "streetmapper_project" }
+                .ifEmpty { "sarani_project" }
             return "${cleaned}_josm.zip"
         }
 

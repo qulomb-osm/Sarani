@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "StreetMapper"
+rootProject.name = "Sarani"
 
 include(":app")
