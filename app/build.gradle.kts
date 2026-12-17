@@ -4,7 +4,6 @@ plugins {
   alias(libs.plugins.google.devtools.ksp)
 
 }
-
 android {
   namespace = "com.example"
   compileSdk {
@@ -16,7 +15,7 @@ android {
   defaultConfig {
     applicationId = "com.aistudio.streetmapper.kqzmxp"
     minSdk = 24
-    targetSdk = 36
+    targetSdk = 37
     versionCode = 1
     versionName = "1.0"
 
