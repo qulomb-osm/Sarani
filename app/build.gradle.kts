@@ -13,7 +13,7 @@ android {
   }
 
   defaultConfig {
-    applicationId = "com.aistudio.streetmapper.kqzmxp"
+    applicationId = "io.github.qulomb_osm.sarani"
     minSdk = 24
     targetSdk = 37
     versionCode = 1
