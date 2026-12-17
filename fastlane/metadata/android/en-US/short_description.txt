@@ -1,0 +1,1 @@
+Sarani automatically snaps crisp, stabilized, compass-oriented roadside photos at your chosen distance interval and packages everything into a ready-to-open JOSM ZIP archive.

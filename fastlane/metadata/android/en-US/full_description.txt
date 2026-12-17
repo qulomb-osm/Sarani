@@ -1,0 +1,33 @@
+Sarani is an offline street-level imagery, GPS survey, and OpenStreetMap annotation app built for field mappers who work with JOSM and local vector maps.
+
+Mount your phone on a bicycle, scooter, car dashboard, or carry it on foot. Sarani captures stabilized, geotagged, and compass-oriented roadside photos at your chosen distance interval and packages your entire survey into a verified JOSM-ready ZIP archive—without using mobile data or cloud servers.
+
+KEY FEATURES
+
+• True 100% Offline Survey & Privacy
+Sarani declares no INTERNET or network-state permissions, bundles zero analytics or tracking SDKs, and disables Android Cloud Auto-Backup (allowBackup="false"). All GPS tracking runs strictly on hardware GPS_PROVIDER, and all tracks, notes, and photos stay locally on your device until you export them.
+
+• Speed-Adaptive Distance Capture
+Automatically triggers JPEG capture every 3 m to 30 m (7 m default) as you move, and auto-pauses below 0.5 m/s (~1.8 km/h) so traffic lights and stops do not create duplicate frames. Capture manual shots anytime, resume saved projects across sessions, and use OLED Blackout Saver mode with the background foreground service to extend battery life on long surveys. Choose from 1280x720, 1600x900, or 1920x1080 presets and 50%–90% JPEG quality.
+
+• Anti-Motion-Blur Camera Pipeline
+Built for moving roadside capture where street signs and shopfronts easily blur:
+- Smart Hybrid Shutter enforces fast daylight shutter ceilings (1/250 s up to 15 km/h, 1/500 s for 15–40 km/h, 1/1000 s above 40 km/h) and smoothly falls back to Auto-AE in low light or shade.
+- Hardware OIS/EIS stabilization paired with optical infinity/hyperfocal focus lock while moving prevents autofocus hunting.
+- A real-time gyroscope jolt filter waits past sudden bumps and selects the sharpest frame from a quick 2-frame pick.
+
+• True North Rear-Camera Compass & 60° FOV Map Review
+Sarani tracks the rear camera's True North azimuth using device orientation sensors and offline geomagnetic declination (working accurately even on sideways mounts), falling back to GPS or track-segment bearing when needed. Inspect your survey in a split-screen workspace powered by offline Mapsforge .map vector files: every numbered waypoint displays a directional arrow, while the selected point shows a 60° viewing cone, bold heading arrow, and live CAM azimuth badge.
+
+• Fast OSM Field Tagging & Verified JOSM ZIP Export
+Pinch-to-zoom photos to read signs and attach notes using 13 one-tap OSM quick-tag presets (maxspeed, highway=bus_stop, crossing, stop, surface, smoothness, oneway, amenity=parking, shop, lit, fixme) or custom text, synced into EXIF ImageDescription. Export a single <project>_josm.zip containing GPX 1.1 track.gpx (tracks, linked photo waypoints, and <camera_direction> extensions) alongside EXIF-geotagged IMG_XXXX.jpg photos with True North GPSImgDirection tags ready to drag directly into JOSM.
+
+OPEN SOURCE
+
+Sarani is licensed under the GNU General Public License v3.0 (GPL-3.0).
+
+PERMISSIONS EXPLAINED
+- Camera: Captures street-level survey photos.
+- Fine/Coarse Location: Reads offline satellite GPS coordinates, speed, altitude, and bearing.
+- Foreground Service & Wake Lock: Keeps GPS distance triggers and camera capture active while Blackout Saver or screen-off recording is running.
+- Notifications: Displays the active recording status notification on Android 13+.
